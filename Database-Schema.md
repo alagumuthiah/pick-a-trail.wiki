@@ -1,4 +1,5 @@
 ## DB Schema
+![Pick-A-Trail](https://github.com/alagumuthiah/pick-a-trail/assets/57620699/ed5501f1-94b0-43d7-9865-5031bdd21775)
 
 ## Users
 | Column Name    | DataType      | Constraints      |
